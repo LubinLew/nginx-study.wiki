@@ -1,1 +1,1 @@
-Welcome to the nginx-study wiki!
+https://blog.lubinlew.site/#/nginx/
